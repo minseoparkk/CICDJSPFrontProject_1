@@ -11,7 +11,7 @@
          
          WHERE type LIKE '%한식%' OR type LIKE '%양식%'
      --> 
-    <if test="fdArr!=null and fdArr.length()>0">
+    <if test="fdArr!=null and fdArr.length >0">
      AND
      <trim prefix="(" suffix=")" prefixOverrides="OR|AND">
       <foreach collection="fdArr" item="fd">
@@ -44,7 +44,7 @@
     SELECT COUNT(*)
     FROM food
     WHERE ${column} LIKE '%'||#{ss}||'%'
-    <if test="fdArr!=null and fdArr.length()>0">
+    <if test="fdArr!=null and fdArr.length >0">
      AND
      <trim prefix="(" suffix=")" prefixOverrides="OR|AND">
       <foreach collection="fdArr" item="fd">
